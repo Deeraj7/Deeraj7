@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "You must find the place inside yourself where nothing is impossible." - **Carl Jung**
+   "You're never given a dream without also being given the power to make it true." - **Norman Vincent Peale**
 </marquee>
 
 ---
