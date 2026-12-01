@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "You're never given a dream without also being given the power to make it true." - **Norman Vincent Peale**
+   "You may be disappointed if you fail, but you are doomed if you don't try." - **Neil Barringham**
 </marquee>
 
 ---
