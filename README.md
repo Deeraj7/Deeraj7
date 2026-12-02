@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "You may be disappointed if you fail, but you are doomed if you don't try." - **Neil Barringham**
+   "You must either modify your dreams or magnify your skills." - **Josh Waitzkin**
 </marquee>
 
 ---
