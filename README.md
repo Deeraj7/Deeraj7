@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "You must either modify your dreams or magnify your skills." - **Josh Waitzkin**
+   "Always forgive your enemies - nothing annoys them so much." - **Brian Tracy**
 </marquee>
 
 ---
