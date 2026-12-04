@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Always forgive your enemies - nothing annoys them so much." - **Brian Tracy**
+   "Human behavior flows from three main sources: desire, emotion, and knowledge." - **Audrey Hepburn**
 </marquee>
 
 ---
