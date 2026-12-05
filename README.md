@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Human behavior flows from three main sources: desire, emotion, and knowledge." - **Audrey Hepburn**
+   "There are more people who wish to be loved than there are who are willing to love." - **Nicolas Chamfort**
 </marquee>
 
 ---
