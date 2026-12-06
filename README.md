@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "There are more people who wish to be loved than there are who are willing to love." - **Nicolas Chamfort**
+   "The journey is what brings us happiness not the destination." - **Chinese Proverb**
 </marquee>
 
 ---
