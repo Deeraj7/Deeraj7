@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "The journey is what brings us happiness not the destination." - **Chinese Proverb**
+   "Through discipline comes freedom." - ****
 </marquee>
 
 ---
