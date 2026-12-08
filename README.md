@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Through discipline comes freedom." - ****
+   "I can think of nothing less pleasurable than a life devoted to pleasure." - **Amelia Earhart**
 </marquee>
 
 ---
