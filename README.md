@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "I can think of nothing less pleasurable than a life devoted to pleasure." - **Amelia Earhart**
+   "You don't get in life what you want; you get in life what you are." - **Aristophanes**
 </marquee>
 
 ---
