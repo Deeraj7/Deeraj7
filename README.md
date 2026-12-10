@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "You don't get in life what you want; you get in life what you are." - **Aristophanes**
+   "Always do what is right. It will gratify half of mankind and astound the other." - **Norman Vincent Peale**
 </marquee>
 
 ---
