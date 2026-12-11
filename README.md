@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Always do what is right. It will gratify half of mankind and astound the other." - **Norman Vincent Peale**
+   "Integrity is the ability to stand by an idea." - **Socrates**
 </marquee>
 
 ---
