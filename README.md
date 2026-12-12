@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Integrity is the ability to stand by an idea." - **Socrates**
+   "The soul should always stand ajar, ready to welcome the ecstatic experience." - **Criss Jami**
 </marquee>
 
 ---
