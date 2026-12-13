@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "The soul should always stand ajar, ready to welcome the ecstatic experience." - **Criss Jami**
+   "Wherever you are, it's the place you need to be." - **Roy T. Bennett**
 </marquee>
 
 ---
