@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Wherever you are, it's the place you need to be." - **Roy T. Bennett**
+   "There is only one thing that makes a dream impossible to achieve: the fear of failure." - **Thomas Jefferson**
 </marquee>
 
 ---
