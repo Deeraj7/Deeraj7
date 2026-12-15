@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "There is only one thing that makes a dream impossible to achieve: the fear of failure." - **Thomas Jefferson**
+   "A Rolling Stone Gathers No Moss." - **Jon Kabat-Zinn**
 </marquee>
 
 ---
