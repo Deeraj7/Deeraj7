@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "A Rolling Stone Gathers No Moss." - **Jon Kabat-Zinn**
+   "First say to yourself what you would be; and then do what you have to do." - **Nikola Tesla**
 </marquee>
 
 ---
