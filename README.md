@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "First say to yourself what you would be; and then do what you have to do." - **Nikola Tesla**
+   "If you want to achieve anything in this world, you have to get used to the idea that not everyone will like you." - **Simon Sinek**
 </marquee>
 
 ---
