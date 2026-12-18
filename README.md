@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "If you want to achieve anything in this world, you have to get used to the idea that not everyone will like you." - **Simon Sinek**
+   "Yesterday is gone. Tomorrow has not yet come. We have only today." - **John Lennon**
 </marquee>
 
 ---
