@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Yesterday is gone. Tomorrow has not yet come. We have only today." - **John Lennon**
+   "Reality is nothing but a collective hunch." - **Mae West**
 </marquee>
 
 ---
