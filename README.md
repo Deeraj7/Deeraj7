@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Reality is nothing but a collective hunch." - **Mae West**
+   "Nothing can survive without food. Everything we consume acts either to heal us or to poison us." - **Benjamin Mays**
 </marquee>
 
 ---
