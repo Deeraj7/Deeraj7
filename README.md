@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Nothing can survive without food. Everything we consume acts either to heal us or to poison us." - **Benjamin Mays**
+   "It's not what happens to you, but how you react to it that matters." - **T.S. Eliot**
 </marquee>
 
 ---
