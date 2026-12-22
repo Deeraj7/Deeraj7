@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "It's not what happens to you, but how you react to it that matters." - **T.S. Eliot**
+   "The truth is not for all men, but for those who seek it." - **Maya Angelou**
 </marquee>
 
 ---
