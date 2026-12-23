@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "The truth is not for all men, but for those who seek it." - **Maya Angelou**
+   "If it is not right, do not do it, if it is not true, do not say it." - **Alan Watts**
 </marquee>
 
 ---
