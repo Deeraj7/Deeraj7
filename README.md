@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "If it is not right, do not do it, if it is not true, do not say it." - **Alan Watts**
+   "Never test the depth of river with both the feet." - **Stephen Hawking**
 </marquee>
 
 ---
