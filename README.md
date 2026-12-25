@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Never test the depth of river with both the feet." - **Stephen Hawking**
+   "Do Something. If it works, do more of it. If it doesn't, do something else." - **Unknown**
 </marquee>
 
 ---
