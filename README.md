@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "Do Something. If it works, do more of it. If it doesn't, do something else." - **Unknown**
+   "You talk when you cease to be at peace with your thoughts." - **Lolly Daskal**
 </marquee>
 
 ---
