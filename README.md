@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "You talk when you cease to be at peace with your thoughts." - **Lolly Daskal**
+   "If you cling to a certain thought with dynamic will power, it finally assumes a tangible outward form." - **Nikola Tesla**
 </marquee>
 
 ---
