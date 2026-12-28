@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "If you cling to a certain thought with dynamic will power, it finally assumes a tangible outward form." - **Nikola Tesla**
+   "A wise person should have money in their head, but not in their heart." - **Dogen**
 </marquee>
 
 ---
