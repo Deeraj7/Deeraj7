@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "A wise person should have money in their head, but not in their heart." - **Dogen**
+   "It's your life; you don't need someone's permission to live the life you want. Be brave to live from your heart." - **Elon Musk**
 </marquee>
 
 ---
