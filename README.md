@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "It's your life; you don't need someone's permission to live the life you want. Be brave to live from your heart." - **Elon Musk**
+   "We cannot expect to be happy always... by experiencing evil as well as good we become wise." - **Colin Powell**
 </marquee>
 
 ---
