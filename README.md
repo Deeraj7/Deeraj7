@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "We cannot expect to be happy always... by experiencing evil as well as good we become wise." - **Colin Powell**
+   "If you do not change direction, you may end up where you are heading." - **Epictetus**
 </marquee>
 
 ---
