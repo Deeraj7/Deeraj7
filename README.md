@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "If you do not change direction, you may end up where you are heading." - **Epictetus**
+   "People rarely succeed unless they have fun in what they are doing." - **Dale Carnegie**
 </marquee>
 
 ---
