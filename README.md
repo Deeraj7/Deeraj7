@@ -18,7 +18,7 @@
 
 ## ✨ Daily Inspiration
 <marquee behavior="scroll" direction="left" scrollamount="5">
-   "People rarely succeed unless they have fun in what they are doing." - **Dale Carnegie**
+   "The more tranquil a man becomes, the greater is his success, his influence, his power for good. Calmness of mind is one of the beautiful jewels of wisdom." - **Maxime Lagace**
 </marquee>
 
 ---
